@@ -1,4 +1,4 @@
-FROM golang:1.26.2-alpine3.22 AS builder
+FROM golang:1.26.4-alpine3.22 AS builder
 RUN apk update && apk add --no-cache openssh-client git
 WORKDIR /app
 COPY go.mod go.sum ./
